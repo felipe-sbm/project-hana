@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hana.Desktop/Hana.Desktop.csproj" />
+  </Folder>
+</Solution>
